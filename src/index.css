@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-linen: #f7f2ea;
+  --color-parchment: #fffdf9;
+  --color-sand: #efe7dc;
+  --color-stone: #e5dccf;
+  --color-stone-strong: #d3c6b5;
+  --color-espresso: #241e1b;
+  --color-umber: #5f544c;
+  --color-taupe: #8b7e74;
+
+  --color-terracotta: #c4573f;
+  --color-terracotta-soft: #faeae5;
+  --color-sage: #447255;
+  --color-sage-soft: #e6f1ea;
+  --color-ochre: #c88b22;
+  --color-ochre-soft: #fbf2dd;
+  --color-indigo-ink: #46607e;
+  --color-indigo-soft: #e7eef6;
+  --color-plum: #855265;
+  --color-plum-soft: #f5e9ee;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
